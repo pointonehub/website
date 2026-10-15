@@ -3,12 +3,16 @@
 # dependencies
 /node_modules
 /.pnp
+<<<<<<< HEAD
 .pnp.*
 .yarn/*
 !.yarn/patches
 !.yarn/plugins
 !.yarn/releases
 !.yarn/versions
+=======
+.pnp.js
+>>>>>>> edd2e2a3e6a588bd8575ff208f28a6745276262a
 
 # testing
 /coverage
@@ -28,11 +32,13 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
 .env*
 !.env.example
+
 
 
 # vercel
