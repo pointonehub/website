@@ -1,7 +1,0 @@
-name = "point-one"
-compatibility_date = "2026-10-15"
-compatibility_flags = ["nodejs_compat"]
-
-[vars]
-RESEND_FROM_EMAIL = "Point One <inquiries@pointonehub.com>"
-CONTACT_TO_EMAIL = "pointoneconsult@gmail.com"
