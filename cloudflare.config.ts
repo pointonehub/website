@@ -17,6 +17,7 @@ export default defineConfig({
       RESEND_API_KEY: bindings.secret(),
       RESEND_FROM_EMAIL: bindings.secret(),
       CONTACT_TO_EMAIL: bindings.secret(),
+      VINEXT_KV_CACHE: bindings.kv(),
     },
   }),
 });
