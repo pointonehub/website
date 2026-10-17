@@ -7,7 +7,7 @@ import { imagesOptimizer } from "@vinext/cloudflare/images/images-optimizer";
 export default defineConfig({
   plugins: [
     vinext({
-      images: { optimizer: imagesOptimizer() },
+      // images: { optimizer: imagesOptimizer() },
       cache: {
         data: kvDataAdapter(),
       },

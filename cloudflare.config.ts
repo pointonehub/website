@@ -13,11 +13,11 @@ export default defineConfig({
     },
     env: {
       ASSETS: bindings.assets(),
-      IMAGES: bindings.images(),
+      // IMAGES: bindings.images(),
       RESEND_API_KEY: bindings.secret(),
       RESEND_FROM_EMAIL: bindings.secret(),
       CONTACT_TO_EMAIL: bindings.secret(),
-      VINEXT_KV_CACHE: bindings.kv(),
+      VINEXT_KV_CACHE: bindings.kv({ id: "b258f528be1c49daa103153de5cc43cf" }),
     },
   }),
 });
