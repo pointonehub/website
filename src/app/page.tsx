@@ -161,9 +161,12 @@ export default function Home() {
 
         <section className="metrics reveal" aria-label="Point One results">
           <article>
-            <strong>$4.2B</strong>
-            <h3>Value Unlocked</h3>
-            <p>across our client portfolio since 2018</p>
+            <strong>100%</strong>
+            <h3>Execution Alignment</h3>
+            <p>
+              bridging the gap between high-level strategy and operational
+              reality
+            </p>
           </article>
           <article>
             <strong>40%</strong>
