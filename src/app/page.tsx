@@ -105,7 +105,8 @@ export default function Home() {
             <p>
               Organizations fail not from a lack of strategy, but from a surplus
               of friction. Between intent and execution lies a vast territory of
-              organizational drag.
+              organizational drag. We institutionalize idea, and cristalize
+              sturctures that operate without need for your daily input.
             </p>
             <p>
               Point One exists to eliminate that drag. We approach business
@@ -189,15 +190,15 @@ export default function Home() {
           </div>
           <div className="partners-copy">
             <p className="eyebrow">The people behind the work</p>
-            <h2>We deploy operators, not recent graduates.</h2>
+            <h2>We deploy expert operators.</h2>
             <p>
               The traditional consulting model relies on leverage: a senior
               partner sells the engagement, and junior analysts execute it.
             </p>
             <p>
-              Point One rejects this structure. Our engagements are led and
-              executed exclusively by seasoned operators—individuals who have
-              built, scaled, and salvaged significant enterprises.
+              Our engagements are led and executed exclusively by seasoned
+              operators—individuals who have built, and scaled significant
+              enterprises.
             </p>
             <p>
               This ensures that the advice you receive is forged in actual
