@@ -41,7 +41,7 @@ const services = [
   [
     "03",
     "Design Thinking and Product Innovation",
-    "You have an idea? we help you cristalize it. We work with you as a Co-Pilot in implementing design choices that shape great products.",
+    "You have an idea? We help you cristalize it. We work with you as a Co-Pilot in implementing design choices that shape great products.",
   ],
   [
     "04",
@@ -51,12 +51,12 @@ const services = [
   [
     "05",
     "Security and Compliance Technical Advisory",
-    "Security and compliance, the backbone of any sustainable enterprise operation, we implement operations that keep your organizaiton safe and compliant, we also specialize in M365 advisory.",
+    "Security and compliance, the backbone of any sustainable enterprise operation, we implement operations that keep your organization safe and compliant, we also specialize in M365 advisory.",
   ],
   [
     "06",
     "AI Integration",
-    "The future is your enterprise + AI, let us ease that journey with seamless intergration.",
+    "The future is your enterprise + AI, let us ease that journey with seamless integration.",
   ],
 ];
 
@@ -105,14 +105,14 @@ export default function Home() {
             <p>
               Organizations fail not from a lack of strategy, but from a surplus
               of friction. Between intent and execution lies a vast territory of
-              organizational drag. We institutionalize idea, and cristalize
+              organizational drag. We institutionalize ideas, and crystallize
               sturctures that operate without need for your daily input.
             </p>
             <p>
               Point One exists to eliminate drag. We approach business
-              architecture with the mindset of a precision, removing
-              redundancies, optimizing critical paths, and ensuring that every
-              component serves the singular objective.
+              architecture with the mindset of precision, removing redundancies,
+              optimizing critical paths, and ensuring that every component
+              serves the singular objective.
             </p>
             <blockquote>
               “We don’t leave you with a deck. We leave you with a machine.”
@@ -165,19 +165,19 @@ export default function Home() {
             <strong>100%</strong>
             <h3>Execution Alignment</h3>
             <p>
-              bridging the gap between high-level strategy and operational
+              Bridging the gap between high-level strategy and operational
               reality
             </p>
           </article>
           <article>
             <strong>40%</strong>
             <h3>Average Time-to-Market Reduction</h3>
-            <p>achieved in operating model redesigns</p>
+            <p>Achieved in operating model redesigns</p>
           </article>
           <article>
             <strong>98%</strong>
             <h3>Implementation Success</h3>
-            <p>vs industry average of 42%</p>
+            <p>Vs industry average of 42%</p>
           </article>
         </section>
 
@@ -197,7 +197,7 @@ export default function Home() {
             </p>
             <p>
               Our engagements are led and executed exclusively by seasoned
-              operators—individuals who have built, and scaled significant
+              operators—individuals who have built and scaled significant
               enterprises.
             </p>
             <p>
