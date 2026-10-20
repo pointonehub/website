@@ -28,7 +28,7 @@ export default defineConfig({
       VINEXT_KV_CACHE: bindings.kv({ id: "b258f528be1c49daa103153de5cc43cf" }),
 
       CONTACT_TO_EMAIL: bindings.text("pointoneconsult@gmail.com"),
-      RESEND_FROM_EMAIL: bindings.text("onboarding@resend.dev"),
+      RESEND_FROM_EMAIL: bindings.text("inquiries@pointonehub.com"),
     },
   }),
 });

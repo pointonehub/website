@@ -205,7 +205,7 @@ export default function Home() {
               operational strategies. We move faster and diagnose accurately.
             </p>
             <a className="button button-outline" href="/contact">
-              Meet the Leadership <span aria-hidden="true">→</span>
+              Discuss an Engagement → <span aria-hidden="true">→</span>
             </a>
           </div>
         </section>
