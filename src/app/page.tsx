@@ -109,8 +109,8 @@ export default function Home() {
               sturctures that operate without need for your daily input.
             </p>
             <p>
-              Point One exists to eliminate that drag. We approach business
-              architecture with the mindset of a precision engineer—removing
+              Point One exists to eliminate drag. We approach business
+              architecture with the mindset of a precision, removing
               redundancies, optimizing critical paths, and ensuring that every
               component serves the singular objective.
             </p>
@@ -201,10 +201,8 @@ export default function Home() {
               enterprises.
             </p>
             <p>
-              This ensures that the advice you receive is forged in actual
-              operational fires, not derived from theoretical textbooks. We move
-              faster, diagnose accurately, and command the immediate respect of
-              your executive team.
+              This ensures that the advice you receive is derived from actual
+              operational strategies. We move faster and diagnose accurately.
             </p>
             <a className="button button-outline" href="/contact">
               Meet the Leadership <span aria-hidden="true">→</span>
