@@ -6,6 +6,7 @@ import Image from "next/image";
 const links = [
   { href: "/#philosophy", label: "Philosophy" },
   { href: "/#services", label: "Services" },
+  { href: "/business-logic", label: "Business Logic" },
 ];
 
 export function SiteHeader() {
