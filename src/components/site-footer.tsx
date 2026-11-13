@@ -66,7 +66,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="footer-bottom">
-        <p>© {currentYear ?? ""} Point One Hub. All rights reserved.</p>
+        <p>© {currentYear ?? ""} Point One. All rights reserved.</p>
         <div className="footer-legal">
           <a href="/privacy">Privacy Policy</a>
           <button type="button" suppressHydrationWarning onClick={() => setActiveDocument("terms")}>
