@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
-type LegalDocument = "privacy" | "terms" | null;
+type LegalDocument = "terms" | null;
 
 export function SiteFooter() {
   const [activeDocument, setActiveDocument] = useState<LegalDocument>(null);
@@ -68,9 +68,7 @@ export function SiteFooter() {
       <div className="footer-bottom">
         <p>© {currentYear ?? ""} Point One Hub. All rights reserved.</p>
         <div className="footer-legal">
-          <button type="button" suppressHydrationWarning onClick={() => setActiveDocument("privacy")}>
-            Privacy Policy
-          </button>
+          <a href="/privacy">Privacy Policy</a>
           <button type="button" suppressHydrationWarning onClick={() => setActiveDocument("terms")}>
             Terms of Engagement
           </button>
@@ -93,58 +91,9 @@ export function SiteFooter() {
         >
           ×
         </button>
-        {activeDocument === "privacy" ? (
-          <PrivacyPolicy />
-        ) : activeDocument === "terms" ? (
-          <TermsOfEngagement />
-        ) : null}
+        {activeDocument === "terms" ? <TermsOfEngagement /> : null}
       </dialog>
     </footer>
-  );
-}
-
-function PrivacyPolicy() {
-  return (
-    <div className="legal-document">
-      <p className="eyebrow">Point One · Privacy</p>
-      <h2 id="legal-dialog-title">Privacy Policy</h2>
-      <p className="legal-updated">Last updated: October 13, 2026</p>
-      <h3>Information you provide</h3>
-      <p>
-        If you prepare an inquiry through this website, the form uses the name,
-        company, email address and engagement context you enter to create a
-        draft in your email application. The website does not submit that draft.
-        If you choose to send it, Point One receives the information in your
-        email.
-      </p>
-      <h3>How we use inquiries</h3>
-      <p>
-        We use information you send to respond to your request, assess whether
-        we may be able to help, and communicate about a potential or current
-        engagement.
-      </p>
-      <h3>Retention and sharing</h3>
-      <p>
-        We handle business inquiries with care and limit access to people who
-        need it to respond or provide services. We do not sell personal
-        information. Email providers and other service providers involved in
-        communications may process information under their own terms.
-      </p>
-      <h3>Your privacy rights</h3>
-      <p>
-        Depending on the law that applies, you may have rights to request access
-        to, correction of, deletion of, or limits on the use of your personal
-        information, and to object to certain processing. You may also contact
-        the Nigeria Data Protection Commission with a complaint. To make a
-        request, email us using the address below.
-      </p>
-      <h3>Contact</h3>
-      <p>
-        For privacy questions, email{" "}
-        <a href="mailto:inquiries@pointonehub.com">inquiries@pointonehub.com</a>
-        .
-      </p>
-    </div>
   );
 }
 
